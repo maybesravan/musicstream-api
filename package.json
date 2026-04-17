@@ -1,0 +1,23 @@
+{
+  "name": "musicstream-backend",
+  "version": "1.0.0",
+  "description": "MusicStream API server — free, no API keys needed",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "helmet": "^8.0.0",
+    "dotenv": "^16.4.5",
+    "express-rate-limit": "^7.4.1",
+    "axios": "^1.7.9",
+    "jsonwebtoken": "^9.0.2",
+    "winston": "^3.17.0"
+  }
+}
